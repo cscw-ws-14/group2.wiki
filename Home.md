@@ -6,6 +6,17 @@ All weekly updates are explained in Detail.
 
 WEEK 1 <br>
 * [BRAINSTORMING IDEAS](https://github.com/cscw-ws-14/group2/wiki/WEEK-1-:-BrainStorming)
+* [SAMPLE PROTOTYPE](https://github.com/cscw-ws-14/group2/wiki/Sample-UI-Prototype)
+* [SAMPLE STORYBOARD](https://github.com/cscw-ws-14/group2/wiki/Sample-Story-Board)
+
+WEEK 2 <br>
+* [UPDATED STORYBOARD](https://github.com/cscw-ws-14/group2/wiki/UPDATED-STORYBOARD)
+* [INTERVIEW](https://github.com/cscw-ws-14/group2/wiki/Interview)
+* [UPDATED PROTOTYPE](https://github.com/cscw-ws-14/group2/wiki/Updated-Prototype)
+
+WEEK 3 <br>
+* [KEYBOARD AND MOUSE EVENTS](https://github.com/cscw-ws-14/group2/wiki/KeyBoard-and-Mouse-Events)
+* [INITIAL FBP](https://github.com/cscw-ws-14/group2/wiki/Intial-FBP)
 
 
 
