@@ -2,6 +2,14 @@
 <h2>Components</h2>
 * **USER (Compound)**
 * **OUTPUT**
+* **CHECK MEETING SCHEDULE**
+* **CHECK IN/OUT STATUS (Compound)**
+* **CHECK BUSY STATUS (Compound)**
+* **READ INPUT**
+* **FUSE INPUT**
+* **IN/OUT CHECK**
+* **BUSY CHECK**
+
 <h3>Flow :</h3>
 
     Checks the Meeting Calendar Database if the user has Meeting/not. <br>
