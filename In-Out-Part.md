@@ -17,6 +17,6 @@ All values are read from the Motion, Keyboard, Mouse sensor.
 * If, InOut status is IN, the DECIDER sends a signal to Broadcast component.
 * If, InOut status is OUT, the DECIDER sends "OUT" to the Display.
 
-[BACK](https://github.com/cscw-ws-14/group2/wiki/Pre-Sensor-Part)
+[BACK](https://github.com/cscw-ws-14/group2/wiki/Updated-FBP-Flow)
 
 [NEXT](https://github.com/cscw-ws-14/group2/wiki/In-Busy-Part)
