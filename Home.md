@@ -18,6 +18,9 @@ WEEK 3 <br>
 * [KEYBOARD AND MOUSE EVENTS](https://github.com/cscw-ws-14/group2/wiki/KeyBoard-and-Mouse-Events)
 * [INITIAL FBP](https://github.com/cscw-ws-14/group2/wiki/Intial-FBP)
 
+WEEK 4 <br>
+* [UPDATED FBP](https://github.com/cscw-ws-14/group2/wiki/Updated-FBP-Flow)
+
 
 
 
