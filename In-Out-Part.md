@@ -8,6 +8,8 @@ All values are read from the Motion, Keyboard, Mouse sensor.
 
 <h3>THE FLOW</h3>
 
+![](https://github.com/cscw-ws-14/group2/blob/master/UPDATED_FLOWS/InOutComponent.png)
+
 * The **BROADCAST** component broadcasts the decision to all the READ INPUT component connect to it.
 * The **READ INPUT** component reads the input values from all the sensors. In our case, Motion, Keyboard, Mouse.
 * It then sends the values to the **RECEIVER** component, which in turn sends it to the CHECK IN/OUT component.
