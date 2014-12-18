@@ -8,6 +8,8 @@ All values are read from the Keyboard, Mouse sensor.
 
 <h3>THE FLOW</h3>
 
+![](https://github.com/cscw-ws-14/group2/blob/master/UPDATED_FLOWS/InBusyComponent.png)
+
 * The next steps till CHECK IN/BUSY component is the same as the IN OUT PART.
 * Finally, The DECIDER from CHECK IN/BUSY component sends either "IN" or "BUSY" to the Display.
 
