@@ -26,6 +26,8 @@ The name pre sensor part is given to explain the flow which takes takes place be
 
 **THE FLOW**
 
+![](https://github.com/cscw-ws-14/group2/blob/master/UPDATED_FLOWS/Pre-Sensor.png)
+
 * Check the status of the day from the main calendar using **CHECK MAIN CALENDAR* component and send result to the DECIDER.
 * The **DECIDER** decides the flow based on the result.
 * If, day status is WORKING, the DECIDER sends a signal (boolean) to **CHECK OFFICE TIMINGS** component.
