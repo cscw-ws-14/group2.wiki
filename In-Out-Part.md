@@ -14,3 +14,7 @@ All values are read from the Motion, Keyboard, Mouse sensor.
 * The **CHECK IN/OUT** component checks the inputs, sends the output to the DECIDER.
 * If, InOut status is IN, the DECIDER sends a signal to Broadcast component.
 * If, InOut status is OUT, the DECIDER sends "OUT" to the Display.
+
+[BACK](https://github.com/cscw-ws-14/group2/wiki/Pre-Sensor-Part)
+
+[NEXT](https://github.com/cscw-ws-14/group2/wiki/In-Busy-Part)
