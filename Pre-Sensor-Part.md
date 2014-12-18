@@ -37,4 +37,6 @@ The name pre sensor part is given to explain the flow which takes takes place be
 * if, meeting status is HasMeeting,the DECIDER sends "BUSY" to the Display.
 * If, meeting status is NoMeeting, the Decider sends a signal(boolean) to BROADCAST component.
 
-[BACK](https://github.com/cscw-ws-14/group2/wiki/Updated-FBP-Flow)   
+[BACK](https://github.com/cscw-ws-14/group2/wiki/Updated-FBP-Flow)            
+
+[NEXT](https://github.com/cscw-ws-14/group2/wiki/In-Out-Part)
