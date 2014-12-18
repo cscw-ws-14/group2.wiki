@@ -10,3 +10,5 @@ All values are read from the Keyboard, Mouse sensor.
 
 * The next steps till CHECK IN/BUSY component is the same as the IN OUT PART.
 * Finally, The DECIDER from CHECK IN/BUSY component sends either "IN" or "BUSY" to the Display.
+
+[HOME](https://github.com/cscw-ws-14/group2/wiki)
