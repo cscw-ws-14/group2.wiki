@@ -16,5 +16,9 @@ The Entire Network Flow runs every 5 mins for each User, i.e Every 5 mins the re
  
 We divide the entire flow into 3 parts : (Just for explaining)
 
+[* PRE SENSOR PART](https://github.com/cscw-ws-14/group2/wiki/Pre-Sensor-Part)
+
+
+
 
 
