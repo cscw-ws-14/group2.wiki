@@ -6,10 +6,15 @@ All the Display Components are connected to a Mosquitto publisher. The Mosquitto
 
 <h3> PRE SENSOR PART </h3>
 
+![](https://github.com/cscw-ws-14/group2/blob/master/UPDATED_FLOWS/Pre-Sensor.png)
+
 <h3> IN OUT PART </h3>
+
+![](https://github.com/cscw-ws-14/group2/blob/master/UPDATED_FLOWS/InOutComponent.png)
 
 <h3> IN BUSY PART </h3>
 
+![](https://github.com/cscw-ws-14/group2/blob/master/UPDATED_FLOWS/InBusyComponent.png)
 
 <b>SMALL UPDATE ON CHECK OFFICE TIME COMPONENT : </b> 
 
