@@ -28,4 +28,18 @@ The UI Prototype is as follows :
 * Even when the number of users increases, it does'nt get cluttered.
 
 
+Thus, we implemented the final User Interface as follows : 
+
+
+Each Room is clickable. When the room is clicked, Full details about the user is displayed.
+
+<b>Full Details </b> - Displayed on the top Right box.
+
+<b> States </b> - Displayed on the bottom right box. 
+
+When clicked on a room the following is displayed on the top right box.
+
+    
+
+
 
