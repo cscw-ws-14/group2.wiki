@@ -11,7 +11,7 @@ All the Display Components are connected to a Mosquitto publisher. The Mosquitto
 <h3> IN BUSY PART </h3>
 
 
-SMALL UPDATE ON CHECK OFFICE TIME COMPONENT : 
+<b>SMALL UPDATE ON CHECK OFFICE TIME COMPONENT : </b> 
 
 The German time zone is GMT + 1 hour. The time is updated , as it was done as GMT before. 
 
