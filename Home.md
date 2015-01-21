@@ -30,6 +30,10 @@ WEEK 5 <br>
 * [FBP IMPLEMENTATION UPDATE](https://github.com/cscw-ws-14/group2/wiki/FBP-IMPLEMENTATION-UPDATE)
 * [USER INTERFACE](https://github.com/cscw-ws-14/group2/wiki/USER-INTERFACE)
 
+WEEK 6 <br>
+* [USER IDENTIFICATION](https://github.com/cscw-ws-14/group2/wiki/USER-IDENTIFICATION)
+* [FLOWS UPDATE](https://github.com/cscw-ws-14/group2/tree/master/DIAGRAM)
+
 
 
 
